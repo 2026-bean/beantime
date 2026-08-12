@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BeanTime ☕</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4eee7;color:#2a1b14}header{height:72px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7%;box-shadow:0 2px 15px #0001}.logo{font-size:23px;font-weight:800;color:#4b2d20}.logo span{display:inline-grid;place-items:center;background:#4b2d20;color:#fff;width:38px;height:38px;border-radius:12px;margin-right:8px}nav a{color:#654b3e;text-decoration:none;margin-left:10px;padding:10px 15px;border-radius:20px;font-weight:700}nav a.active{background:#eadbce}.hero{padding:70px 9%;min-height:470px;background:linear-gradient(120deg,#2e1b13,#754b32);color:#fff;display:flex;align-items:center;justify-content:space-between}.hero h1{font:700 62px Georgia;margin:18px 0}.hero h1 i{color:#e8b37d}.hero p{font-size:18px;line-height:1.6;max-width:570px;color:#eadfd7}.pill{color:#f0bb89;font-size:12px;font-weight:bold;letter-spacing:2px}.coffee{font-size:180px}.hero-btn,.btn{display:inline-block;border:0;border-radius:12px;padding:14px 20px;background:#4b2d20;color:#fff;text-decoration:none;font-weight:800;cursor:pointer}.hero .hero-btn{background:#fff;color:#4b2d20;margin-top:12px}.rewards{width:86%;margin:-45px auto 50px;background:#fff;border-radius:20px;box-shadow:0 15px 40px #0001;display:grid;grid-template-columns:2fr repeat(4,1fr);overflow:hidden}.intro{padding:25px}.intro small,label,.section small{color:#c46c38;font-size:11px;font-weight:800;letter-spacing:1.5px}.intro h2{font:700 27px Georgia}.reward{text-align:center;padding:25px 10px;border-left:1px solid #eee}.reward span{display:block;font-size:34px;margin:8px}.featured{background:#f1dfca}main{width:86%;max-width:1150px;margin:auto auto 70px}.head{display:flex;justify-content:space-between;align-items:end}.head h2{font:700 38px Georgia;margin:6px 0 20px}.points{background:#4b2d20;color:#fff;padding:11px 18px;border-radius:30px;font-weight:bold}.grid{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}.card{background:#fff;border:1px solid #e6dbd0;border-radius:20px;padding:28px;box-shadow:0 10px 25px #0000000a}.location{display:grid;grid-template-columns:auto 1fr;gap:15px}.icon{width:50px;height:50px;border-radius:15px;background:#f0dfce;display:grid;place-items:center;font-size:23px}.location p{color:#776a61;line-height:1.5}.location .btn,.status,#test{grid-column:1/-1}.status{min-height:18px;font-size:13px;font-weight:bold}.test{border:0;background:#eee0d3;color:#684634;border-radius:10px;padding:12px;font-weight:bold;cursor:pointer}.clock{text-align:center}.timer{font-size:64px;font-weight:800;font-variant-numeric:tabular-nums;margin:25px 0 10px;letter-spacing:2px}.state{color:#776a61;margin-bottom:20px}.controls{display:flex;justify-content:center;gap:8px}.btn:disabled{opacity:.4;cursor:not-allowed}.pause{background:#e9ddcf;color:#4b2d20}.reset{background:#f1e5db;color:#684a3c}.progress{margin-top:20px}.progress-top{display:flex;justify-content:space-between}.track{height:17px;background:#eee5dd;border-radius:20px;overflow:hidden;margin:20px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#c46c38,#e6ad72);transition:width .2s}.marks{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;font-size:12px;color:#776a61}.marks b{display:grid;place-items:center;margin:auto auto 5px;width:32px;height:32px;background:#eee5dd;border-radius:50%;color:#4b2d20}.rewardmsg{text-align:center;font-weight:bold;color:#4b2d20;margin-top:20px}.band{background:#2a1b14;color:#fff;padding:45px 9%;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.band h3{font:700 25px Georgia;margin:8px 0}.band p{color:#cfc0b7}footer{padding:25px 7%;background:#17100c;color:#c8b9b0;display:flex;gap:30px}footer a{color:#e4ac79;text-decoration:none}@media(max-width:800px){.hero{padding:50px 7%;display:block}.coffee{font-size:120px;text-align:center}.rewards{width:92%;grid-template-columns:1fr 1fr}.intro{grid-column:1/-1}.grid{grid-template-columns:1fr}main{width:92%}}@media(max-width:550px){.hero h1{font-size:42px}.timer{font-size:42px}.head{display:block}.band{grid-template-columns:1fr}footer{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#"><span>☕</span>BeanTime</a><nav><a class="active" href="#">Inicio</a><a href="#reglas">Reglas</a></nav></header>
+<section class="hero"><div><div class="pill">COFFEE • WORK • REWARD</div><h1>Tu tiempo<br><i>vale una bebida.</i></h1><p>Cada hora que disfrutas en nuestro local se convierte en 1 punto. Acumula y desbloquea recompensas.</p><a class="hero-btn" href="#app">Empezar ↓</a></div><div class="coffee">☕</div></section>
+<section class="rewards"><div class="intro"><small>RECOMPENSAS</small><h2>Gana puntos,<br>gana bebidas.</h2></div><div class="reward"><small>05 PUNTOS</small><span>🥤</span><b>MEDIANA</b></div><div class="reward"><small>10 PUNTOS</small><span>🥤</span><b>GRANDE</b></div><div class="reward featured"><small>15 PUNTOS</small><span>🏆</span><b>VENTI</b></div></section>
+<main id="app"><div class="head"><div><div class="section"><small>MI SESIÓN</small><h2>Acumula tus puntos</h2></div></div><div id="points" class="points">0 PUNTOS</div></div>
+<div class="grid">
+<div class="card location"><div class="icon">📍</div><div><label>PASO 1</label><h3>Confirma tu ubicación</h3><p>Permite la ubicación o usa el modo prueba para comprobar el cronómetro.</p></div><button id="locationBtn" class="btn">Permitir ubicación</button><div id="status" class="status"></div><button id="testBtn" class="test">🧪 MODO PRUEBA</button></div>
+<div class="card clock"><label>PASO 2 · CRONÓMETRO</label><div id="timer" class="timer">00:00:00</div><div id="stateText" class="state">Primero autoriza la ubicación</div><div class="controls"><button id="startBtn" class="btn" disabled>▶ INICIAR</button><button id="pauseBtn" class="btn pause" disabled>Ⅱ PAUSAR</button><button id="resetBtn" class="btn reset">↻</button></div><p>60 minutos reales = 1 punto.</p></div>
+</div>
+<div class="card progress"><div class="progress-top"><div><label>PROGRESO</label><h3>Próxima recompensa</h3></div><b id="prog">0 / 15</b></div><div class="track"><div id="bar" class="bar"></div></div><div class="marks"><div><b>5</b>Pequeña</div><div><b>10</b>Mediana</div><div><b>15</b>Grande</div><div><b>20</b>Venti</div></div><div id="rewardMsg" class="rewardmsg">Pulsa MODO PRUEBA para empezar a probar.</div></div></main>
+<section class="band" id="reglas"><div><small>01</small><h3>Quédate</h3><p>Disfruta tu tiempo en el local.</p></div><div><small>02</small><h3>Acumula</h3><p>1 punto por cada hora.</p></div><div><small>03</small><h3>Premia</h3><p>Canjea tus puntos por bebidas.</p></div></section>
+<footer><b>☕ BeanTime</b><a href="#reglas">Reglas</a><span>Tu tiempo. Tus puntos. Tus premios.</span></footer>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const KEY="beantime_ultra";
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){}
+let elapsed=Number(saved.elapsed)||0;
+let running=false;
+let startedAt=0;
+let authorized=!!saved.authorized;
+
+function nowSeconds(){return running?elapsed+(Date.now()-startedAt)/1000:elapsed}
+function timeText(s){s=Math.floor(s);let h=Math.floor(s/3600),m=Math.floor((s%3600)/60),x=s%60;return [h,m,x].map(n=>String(n).padStart(2,"0")).join(":")}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({elapsed:nowSeconds(),authorized}))}catch(e){}}
+function draw(){
+ let sec=nowSeconds(), pts=Math.floor(sec/3600);
+ $("timer").textContent=timeText(sec);
+ $("points").textContent=pts+" "+(pts===1?"PUNTO":"PUNTOS");
+ $("prog").textContent=Math.min(pts,15)+" / 20";
+ $("bar").style.width=(Math.min(pts,15)/20*100)+"%";
+ $("startBtn").disabled=!authorized||running;
+ $("pauseBtn").disabled=!running;
+ $("stateText").textContent=running?"🟢 CRONÓMETRO ACTIVO":authorized?"🟢 LISTO PARA INICIAR":"🔒 AUTORIZA LA UBICACIÓN";
+ let next=[{p:5,n:"bebida pequeña"},{p:10,n:"bebida mediana"},{p:15,n:"bebida grande"},{p:15,n:"bebida Venti"}].find(x=>pts<x.p);
+ $("rewardMsg").textContent=next?"Te faltan "+(next.p-pts)+" punto(s) para "+next.n+".":"🏆 ¡15 puntos! Bebida Venti desbloqueada.";
+ document.querySelectorAll(".marks b").forEach((e,i)=>{let ok=pts>=[5,10,15][i];e.style.background=ok?"#c46c38":"#eee5dd";e.style.color=ok?"white":"#4b2d20"});
+ save();
+}
+$("testBtn").onclick=function(){authorized=true;$("status").textContent="🧪 Modo prueba activado. Ya puedes iniciar.";draw()};
+$("locationBtn").onclick=function(){
+ if(!navigator.geolocation){$("status").textContent="⚠️ Tu navegador no permite ubicación. Usa MODO PRUEBA.";return}
+ $("status").textContent="📍 Solicitando ubicación...";
+ navigator.geolocation.getCurrentPosition(function(){
+   authorized=true;$("status").textContent="✅ Ubicación autorizada. Ya puedes iniciar.";draw();
+ },function(){ $("status").textContent="⚠️ No se pudo autorizar. Usa MODO PRUEBA para probar el cronómetro.";draw();},{enableHighAccuracy:true,timeout:10000,maximumAge:0});
+};
+$("startBtn").onclick=function(){if(!authorized||running)return;running=true;startedAt=Date.now();draw()};
+$("pauseBtn").onclick=function(){if(!running)return;elapsed=nowSeconds();running=false;startedAt=0;draw()};
+$("resetBtn").onclick=function(){elapsed=0;running=false;startedAt=0;draw()};
+window.addEventListener("beforeunload",save);
+setInterval(function(){if(running)draw()},100);
+draw();
+})();
+</script>
+</body></html>
